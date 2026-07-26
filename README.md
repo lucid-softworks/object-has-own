@@ -6,6 +6,7 @@ narrow an otherwise unknown object to contain the checked key.
 ```ts
 import { hasOwn } from "@lucid-softworks/object-has-own";
 
+const value: object = { id: "user-1" };
 if (hasOwn(value, "id")) {
   value.id; // unknown
 }
